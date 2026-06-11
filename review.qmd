@@ -1,0 +1,48 @@
+---
+title: "Review: [Article title]"
+date: today
+format:
+  typst:
+    fontsize: 11pt
+    number-sections: true
+    toc: true
+    margin:
+      x: 2.5cm
+      y: 2.5cm
+    include-in-header:
+      text: |
+        #show link: set text(fill: blue)
+        #show quote: it => pad(left: 1em,
+          block(
+            stroke: (left: 2pt + gray),
+            inset: (left: 0.75em),
+            it.body
+          )
+        )
+bibliography: references.bib
+csl: apa.csl
+---
+
+## Summary
+
+## Computational review
+
+## Main comments
+
+### Comment 1
+
+### Comment 2
+
+### Comment 3
+
+## Minor comments
+
+### Comment 1
+
+### Comment 2
+
+## Reviewer
+
+[Your name], [Your institution], [ORCID](https://orcid.org/[your-orcid])
+
+Note: I sign all of my reviews to improve the transparency and quality of the review process.
